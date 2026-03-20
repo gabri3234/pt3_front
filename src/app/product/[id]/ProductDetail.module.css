@@ -1,0 +1,72 @@
+.container {
+  padding: 2rem;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.backButton {
+  margin-bottom: 20px;
+  padding: 8px 16px;
+  cursor: pointer;
+  border-radius: 4px;
+  background-color: #2ab400;
+  border: 1px solid #000000;
+}
+
+.backButton:hover {
+  background-color: #00b909;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: start;
+}
+
+.badge {
+  background-color: #15b100;
+  padding: 4px 8px;
+  border-radius: 4px;
+}
+
+.title {
+  margin-top: 10px;
+  margin-bottom: 5px;
+}
+
+.brand {
+  color: gray;
+  margin: 0;
+}
+
+.price {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #2c3e50;
+  margin: 20px 0;
+}
+
+.stockBox {
+  padding: 15px;
+  background-color: #00a108;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.stockBox p {
+  margin: 0;
+}
+
+.lowStock {
+  color: rgb(255, 255, 255);
+  margin-left: 10px;
+}
+
+.descriptionBox {
+  margin-top: 20px;
+}
+
+.descriptionBox p {
+  line-height: 1.6;
+}
